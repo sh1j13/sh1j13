@@ -80,11 +80,11 @@ sh1j13@linux:~$ neofetch --minimal
 ### `$ cat ~/.contact`
 
 <p>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-YOUR__EMAIL%40example.com-0d1117?style=flat-square&logo=gmail&logoColor=00ff9d" alt="Email" />
+  <a href="mailto:5h1j13sj@gmail.com">
+    <img src="https://img.shields.io/badge/Email-5h1j13sj%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=00ff9d" alt="Email" />
   </a>
-  <a href="https://x.com/YOUR_X_HANDLE">
-    <img src="https://img.shields.io/badge/X-@YOUR__X__HANDLE-0d1117?style=flat-square&logo=x&logoColor=38bdf8" alt="X" />
+  <a href="https://x.com/5h1j13">
+    <img src="https://img.shields.io/badge/X-@5h1j13-0d1117?style=flat-square&logo=x&logoColor=38bdf8" alt="X" />
   </a>
   <a href="https://github.com/sh1j13">
     <img src="https://img.shields.io/badge/GitHub-@sh1j13-0d1117?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub" />
