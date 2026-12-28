@@ -41,6 +41,7 @@ sh1j13@linux:~$ neofetch --minimal
 
 | Project | Stack | Description / 简介 |
 | :--- | :--- | :--- |
+| **[bilitune](https://github.com/sh1j13/bilitune)** ![release](https://img.shields.io/github/v/release/sh1j13/bilitune?style=flat-square&color=38bdf8&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/sh1j13/bilitune?style=flat-square&color=00ff9d&labelColor=0d1117) | `Rust` · `TUI` · `PipeWire` | Linux / GNOME native Bilibili terminal music player with 16-bit pixel turntables, background daemon, MPRIS & karaoke lyrics.<br />基于 Rust 打造的 Linux / GNOME 原生哔哩哔哩终端音乐播放器（16-bit 像素唱机 · 后台常驻 · MPRIS · 逐字歌词）。 |
 | **[shshelf](https://github.com/sh1j13/shshelf)** ![stars](https://img.shields.io/github/stars/sh1j13/shshelf?style=flat-square&color=00ff9d&labelColor=0d1117) | `Rust` · `TUI` | Terminal script and environment variable manager with a Yazi-style 3-pane TUI.<br />基于 Rust 的 Yazi 风格三栏 TUI 终端脚本与环境变量管理器。 |
 | **[side-ai-pro](https://github.com/sh1j13/side-ai-pro)** ![release](https://img.shields.io/github/v/release/sh1j13/side-ai-pro?style=flat-square&color=38bdf8&labelColor=0d1117) | `TypeScript` · `Preact` · `WXT` | Multi-AI side panel & 2/3-pane broadcast workspace extension (Gemini, ChatGPT, Claude, DeepSeek, Qwen, ChatGLM, Kimi).<br />多平台 AI 侧边栏与 2/3 分屏群发工作台浏览器扩展。 |
 
